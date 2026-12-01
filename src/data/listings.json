@@ -4,7 +4,7 @@
     "address": "大阪府箕面市小野原西4-4-16",
     "url": "https://sois.kwansei.ac.jp/osaka-international-school/about/contacts-location"
   },
-  "dataAsOf": "2026-11-27T09:02:55+09:00",
+  "dataAsOf": "2026-12-01T09:03:56+09:00",
   "homes": [
     {
       "id": "N002",
@@ -12,12 +12,12 @@
       "neighborhood": "箕面 · 箕面3丁目",
       "layout": "4LDK",
       "bedrooms": 4,
-      "moveIn": "Able预计12月中旬，Housecom预计12月下旬，另一中介写协商",
+      "moveIn": "Able预计12月中旬，Housecom和いい部屋写入住协商",
       "lease": "普通借家 · 2年",
       "parking": "1台，另1.5万日元/月，须随租约签",
       "summary": "四间卧室，更接近20万预算。月租加须随租约签的一个车位为19.5万日元，其他费用另计。",
       "attention": [
-        "当前三份广告写12月中旬、12月下旬或协商。曾写12月20日的 at home 原链接已无法打开。同编号转载仍显示该日期，更新日未标。实际交付日待确认。",
+        "原Housecom 12月下旬广告的链接已打不开。现在能核到的是12月中旬或入住协商。较早的12月20日仅为历史广告记录，实际交付日待确认。",
         "到校导航15分钟；按12公里/小时加3分钟缓冲，慢骑情景约23分钟。",
         "先展示原 at home 户型。Able 版房间分配和面积有差异，待核。HOME’S 历史参考写4SLDK。"
       ],
@@ -55,8 +55,8 @@
           "value": "94,100 / 33,000 / 16,500日元"
         },
         {
-          "label": "保险（Housecom来源）",
-          "value": "1年17,900日元，实际保费以合同为准"
+          "label": "保险（现行SUUMO来源）",
+          "value": "2年17,900日元，实际保费以合同为准"
         },
         {
           "label": "中介费（Able来源）",
@@ -75,7 +75,7 @@
       "built": "2011-09",
       "status": "verified",
       "statusNote": "已核公开广告和地址级通学证据，实际空室仍需中介确认",
-      "checkedAt": "2026-11-27T09:01:06+09:00",
+      "checkedAt": "2026-12-01T09:02:06+09:00",
       "parkingYen": 15000,
       "photos": [
         {
@@ -227,12 +227,12 @@
         {
           "label": "いい部屋",
           "url": "https://www.eheya.net/detail/300001683083007000001/",
-          "observedAt": "2026-11-27T09:02:55+09:00"
+          "observedAt": "2026-12-01T09:03:56+09:00"
         },
         {
           "label": "Able",
           "url": "https://www.able.co.jp/detail/Detail.do?bk=000000763191677001",
-          "observedAt": "2026-11-27T09:01:06+09:00"
+          "observedAt": "2026-12-01T09:02:06+09:00"
         },
         {
           "label": "LIFULL HOME’S",
@@ -240,7 +240,17 @@
           "observedAt": "2026-11-07"
         },
         {
-          "label": "SUUMO · Housecom（12月下旬）",
+          "label": "Housecom A号室（入住协商）",
+          "url": "https://www.housecom.jp/room_5694156/",
+          "observedAt": "2026-12-01T09:06:14+09:00"
+        },
+        {
+          "label": "SUUMO · 当前招租（入住协商、保险）",
+          "url": "https://suumo.jp/chintai/jnc_000110841831/?bc=100534739900",
+          "observedAt": "2026-12-01T09:06:14+09:00"
+        },
+        {
+          "label": "SUUMO · Housecom（12月下旬旧广告，现不可访问）",
           "url": "https://suumo.jp/chintai/bc_100537307523/",
           "observedAt": "2026-11-27T09:04:59+09:00"
         },
@@ -578,6 +588,11 @@
           "label": "chintai-lab.jp",
           "url": "https://chintai-lab.jp/osaka/properties/atbb-6981686291/",
           "observedAt": "2026-11-22T09:00:25+09:00"
+        },
+        {
+          "label": "SUUMO（现行转载）",
+          "url": "https://suumo.jp/chintai/jnc_000089160981/?bc=100539450760",
+          "observedAt": "2026-12-01T09:03:37+09:00"
         }
       ],
       "sourceUrl": "https://www.minoh-ichiba.jp/chintai/detail-65ec02af83588c61da811414/"
@@ -787,7 +802,12 @@
           "observedAt": "2026-11-25T08:56:05+09:00"
         },
         {
-          "label": "SUUMO",
+          "label": "LIFULL HOME’S · 江坂店（在刊及完整门牌）",
+          "url": "https://www.homes.co.jp/chintai/b-1034530349304/",
+          "observedAt": "2026-12-01T09:04:04+09:00"
+        },
+        {
+          "label": "SUUMO（旧广告，现不可访问）",
           "url": "https://suumo.jp/chintai/bc_100527787208/",
           "observedAt": "2026-11-23T09:25:20+09:00"
         },
