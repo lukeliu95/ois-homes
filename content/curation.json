@@ -6,12 +6,13 @@
       "neighborhood": "箕面 · 箕面3丁目",
       "layout": "4LDK",
       "bedrooms": 4,
-      "moveIn": "Able预计12月中旬，Housecom和いい部屋写入住协商",
+      "moveIn": "入住时间协商；另一中介标洽谈中，实际状态待核",
       "lease": "普通借家 · 2年",
-      "parking": "1台，另1.5万日元/月，须随租约签",
-      "summary": "四间卧室，更接近20万预算。月租加须随租约签的一个车位为19.5万日元，其他费用另计。",
+      "parking": "车位报价有分歧：每月1.5万或0日元，是否必租待核",
+      "summary": "四间卧室，月租18万日元。车位报价和实际招租状态有差异，需再确认。",
       "attention": [
-        "原Housecom 12月下旬广告的链接已打不开。现在能核到的是12月中旬或入住协商。较早的12月20日仅为历史广告记录，实际交付日待确认。",
+        "Able原广告已结束。Housecom和富士SUUMO仍刊登，另一中介网页标洽谈中（11月28日更新）；实际可租状态待核。",
+        "Housecom及富士的SUUMO广告写车位每月1.5万，富士官网写0；实际费用和是否必租待核。",
         "到校导航15分钟；按12公里/小时加3分钟缓冲，慢骑情景约23分钟。",
         "先展示原 at home 户型。Able 版房间分配和面积有差异，待核。HOME’S 历史参考写4SLDK。"
       ],
@@ -26,7 +27,7 @@
         },
         {
           "label": "停车",
-          "value": "1台，1.5万日元/月，须随租约签"
+          "value": "Housecom及富士SUUMO列每月1.5万，富士官网列0；待核"
         },
         {
           "label": "每月支持服务",
@@ -53,8 +54,8 @@
           "value": "2年17,900日元，实际保费以合同为准"
         },
         {
-          "label": "中介费（Able来源）",
-          "value": "99,000日元"
+          "label": "中介费",
+          "value": "现行报价待核；Able旧广告曾列99,000日元"
         },
         {
           "label": "续约费",
@@ -74,15 +75,15 @@
         "nonrefundable_contract_one_time_yen": null,
         "parking": {
           "spaces": 1,
-          "fee_yen": 15000,
-          "note": "Able及いい部屋写车位须与租约同时签，1台另1.5万日元/月。"
+          "fee_yen": null,
+          "note": "Housecom与同一富士箕面支店的SUUMO广告各列每月1.5万；富士官网列0，价格及是否必租待核。"
         },
         "lease": {
           "type": "ordinary",
           "term_months": 24,
-          "note": "普通借家2年由当前Able和いい部屋新广告佐证。"
+          "note": "现行SUUMO富士箕面支店广告写普通借家2年。"
         },
-        "move_in": "Able预计12月中旬；Housecom和いい部屋写入住协商；原Housecom 12月下旬广告本轮404",
+        "move_in": "Housecom和富士SUUMO广告写入住协商；另有中介网页标洽谈中，实际可租状态待核",
         "extra_costs": {
           "cleaning_yen": 94100,
           "key_exchange_yen": 33000,
@@ -90,9 +91,10 @@
           "support_yen_month": 1210,
           "guarantee_initial": "月总付额50%",
           "guarantee_monthly": "月总付额2%",
-          "broker_able_yen": 99000,
+          "broker_able_yen": null,
           "insurance": "现行SUUMO转载列2年17,900日元，Housecom现页只写须投保。以合同为准。",
-          "renewal_yen": 90000
+          "renewal_yen": 90000,
+          "broker_note": "Able旧广告曾列99000日元，现行中介费用未核。"
         },
         "qualification_status": "verified_match",
         "listing_status": "advertised",
@@ -112,10 +114,10 @@
         }
       },
       "mediaOrder": [
-        "15-able-exterior.jpg",
+        "02.jpg",
         "01.jpg",
         "16-able-floorplan.jpg",
-        "02.jpg",
+        "15-able-exterior.jpg",
         "03.jpg",
         "04.jpg",
         "05.jpg",
@@ -130,10 +132,10 @@
         "14.jpg"
       ],
       "captionOverrides": {
-        "15-able-exterior.jpg": "房屋外观",
+        "15-able-exterior.jpg": "Able旧广告外观（与当前广告角度不同，待核）",
         "01.jpg": "户型图（原 at home 版本）",
         "16-able-floorplan.jpg": "户型图（Able版本，房间分配不同，待核）",
-        "02.jpg": "房屋外观",
+        "02.jpg": "房屋外观（与当前广告一致）",
         "03.jpg": "室内实拍",
         "04.jpg": "室内实拍",
         "05.jpg": "室内实拍",
@@ -152,12 +154,22 @@
         {
           "label": "Housecom A号室（入住协商）",
           "url": "https://www.housecom.jp/room_5694156/",
-          "observedAt": "2026-12-01T09:06:14+09:00"
+          "observedAt": "2026-12-02T20:05:33+09:00"
         },
         {
-          "label": "SUUMO · 当前招租（入住协商、保险）",
-          "url": "https://suumo.jp/chintai/jnc_000110841831/?bc=100534739900",
-          "observedAt": "2026-12-01T09:06:14+09:00"
+          "label": "富士官网（车位报价0，待核）",
+          "url": "https://www.iiheya.jp/chintai/B404506587/fuji-hs-minoh-611703/",
+          "observedAt": "2026-12-02T20:05:26+09:00"
+        },
+        {
+          "label": "另一中介（标洽谈中，11月28日更新）",
+          "url": "https://www.mapleminoh.co.jp/rent/detail/2191",
+          "observedAt": "2026-12-02T20:05:26+09:00"
+        },
+        {
+          "label": "Able（原广告已结束）",
+          "url": "https://www.able.co.jp/detail/Detail.do?bk=000000763191677001",
+          "observedAt": "2026-12-02T20:04:37+09:00"
         },
         {
           "label": "SUUMO · Housecom（12月下旬旧广告，现不可访问）",

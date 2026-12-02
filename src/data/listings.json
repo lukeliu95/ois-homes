@@ -4,7 +4,7 @@
     "address": "大阪府箕面市小野原西4-4-16",
     "url": "https://sois.kwansei.ac.jp/osaka-international-school/about/contacts-location"
   },
-  "dataAsOf": "2026-12-01T09:03:56+09:00",
+  "dataAsOf": "2026-12-02T20:05:32+09:00",
   "homes": [
     {
       "id": "N002",
@@ -12,12 +12,13 @@
       "neighborhood": "箕面 · 箕面3丁目",
       "layout": "4LDK",
       "bedrooms": 4,
-      "moveIn": "Able预计12月中旬，Housecom和いい部屋写入住协商",
+      "moveIn": "入住时间协商；另一中介标洽谈中，实际状态待核",
       "lease": "普通借家 · 2年",
-      "parking": "1台，另1.5万日元/月，须随租约签",
-      "summary": "四间卧室，更接近20万预算。月租加须随租约签的一个车位为19.5万日元，其他费用另计。",
+      "parking": "车位报价有分歧：每月1.5万或0日元，是否必租待核",
+      "summary": "四间卧室，月租18万日元。车位报价和实际招租状态有差异，需再确认。",
       "attention": [
-        "原Housecom 12月下旬广告的链接已打不开。现在能核到的是12月中旬或入住协商。较早的12月20日仅为历史广告记录，实际交付日待确认。",
+        "Able原广告已结束。Housecom和富士SUUMO仍刊登，另一中介网页标洽谈中（11月28日更新）；实际可租状态待核。",
+        "Housecom及富士的SUUMO广告写车位每月1.5万，富士官网写0；实际费用和是否必租待核。",
         "到校导航15分钟；按12公里/小时加3分钟缓冲，慢骑情景约23分钟。",
         "先展示原 at home 户型。Able 版房间分配和面积有差异，待核。HOME’S 历史参考写4SLDK。"
       ],
@@ -32,7 +33,7 @@
         },
         {
           "label": "停车",
-          "value": "1台，1.5万日元/月，须随租约签"
+          "value": "Housecom及富士SUUMO列每月1.5万，富士官网列0；待核"
         },
         {
           "label": "每月支持服务",
@@ -59,8 +60,8 @@
           "value": "2年17,900日元，实际保费以合同为准"
         },
         {
-          "label": "中介费（Able来源）",
-          "value": "99,000日元"
+          "label": "中介费",
+          "value": "现行报价待核；Able旧广告曾列99,000日元"
         },
         {
           "label": "续约费",
@@ -75,16 +76,16 @@
       "built": "2011-09",
       "status": "verified",
       "statusNote": "已核公开广告和地址级通学证据，实际空室仍需中介确认",
-      "checkedAt": "2026-12-01T09:02:06+09:00",
-      "parkingYen": 15000,
+      "checkedAt": "2026-12-02T20:05:32+09:00",
+      "parkingYen": null,
       "photos": [
         {
-          "src": "/media/N002/15-able-exterior.jpg",
+          "src": "/media/N002/02.jpg",
           "kind": "exterior",
-          "caption": "房屋外观",
-          "sourceUrl": "https://img.able.co.jp/awsorg/bk/2000/16/77/000000000191677/021/0000000001916770001_20261031152556243.JPG?interpolation=lanczos-none&output-quality=80&resize=846:*",
-          "width": 846,
-          "height": 634
+          "caption": "房屋外观（与当前广告一致）",
+          "sourceUrl": "https://www.athome.co.jp/image_files/path/iLAI64rGSisQzkZW-s-Ywg==",
+          "width": 640,
+          "height": 640
         },
         {
           "src": "/media/N002/01.jpg",
@@ -103,12 +104,12 @@
           "height": 634
         },
         {
-          "src": "/media/N002/02.jpg",
+          "src": "/media/N002/15-able-exterior.jpg",
           "kind": "exterior",
-          "caption": "房屋外观",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/iLAI64rGSisQzkZW-s-Ywg==",
-          "width": 640,
-          "height": 640
+          "caption": "Able旧广告外观（与当前广告角度不同，待核）",
+          "sourceUrl": "https://img.able.co.jp/awsorg/bk/2000/16/77/000000000191677/021/0000000001916770001_20261031152556243.JPG?interpolation=lanczos-none&output-quality=80&resize=846:*",
+          "width": 846,
+          "height": 634
         },
         {
           "src": "/media/N002/03.jpg",
@@ -213,7 +214,7 @@
         "distanceKm": 4,
         "ascentM": 22,
         "slowMinutes": 23,
-        "note": "公开完整门牌地址点，出租A栋具体玄关和自行车出口未实地核。",
+        "note": "A栋公开完整门牌至学校地址点；具体玄关和自行车出口未实地核，路线观测时间保持原日。",
         "url": "https://www.google.com/maps/dir/?api=1&origin=%E7%AE%95%E9%9D%A2%E5%B8%82%E7%AE%95%E9%9D%A23%E4%B8%81%E7%9B%AE7-27&destination=Osaka%20International%20School%20%E7%AE%95%E9%9D%A2%E5%B8%82&travelmode=bicycling",
         "observedAt": "2026-11-07T12:07:52+09:00",
         "image": {
@@ -225,29 +226,34 @@
       },
       "sources": [
         {
-          "label": "いい部屋",
-          "url": "https://www.eheya.net/detail/300001683083007000001/",
-          "observedAt": "2026-12-01T09:03:56+09:00"
+          "label": "SUUMO",
+          "url": "https://suumo.jp/chintai/jnc_000110841831/?bc=100534739900",
+          "observedAt": "2026-12-02T20:05:32+09:00"
         },
         {
-          "label": "Able",
-          "url": "https://www.able.co.jp/detail/Detail.do?bk=000000763191677001",
-          "observedAt": "2026-12-01T09:02:06+09:00"
-        },
-        {
-          "label": "LIFULL HOME’S",
-          "url": "https://www.homes.co.jp/chintai/b-1168730108247/",
-          "observedAt": "2026-11-07"
+          "label": "myhome.nifty.com",
+          "url": "https://myhome.nifty.com/rent/osaka/minoshi_ct/detail_1335b1a9bc0d3cdc9412aa3cebc5bb92/",
+          "observedAt": "2026-12-02T20:05:27+09:00"
         },
         {
           "label": "Housecom A号室（入住协商）",
           "url": "https://www.housecom.jp/room_5694156/",
-          "observedAt": "2026-12-01T09:06:14+09:00"
+          "observedAt": "2026-12-02T20:05:33+09:00"
         },
         {
-          "label": "SUUMO · 当前招租（入住协商、保险）",
-          "url": "https://suumo.jp/chintai/jnc_000110841831/?bc=100534739900",
-          "observedAt": "2026-12-01T09:06:14+09:00"
+          "label": "富士官网（车位报价0，待核）",
+          "url": "https://www.iiheya.jp/chintai/B404506587/fuji-hs-minoh-611703/",
+          "observedAt": "2026-12-02T20:05:26+09:00"
+        },
+        {
+          "label": "另一中介（标洽谈中，11月28日更新）",
+          "url": "https://www.mapleminoh.co.jp/rent/detail/2191",
+          "observedAt": "2026-12-02T20:05:26+09:00"
+        },
+        {
+          "label": "Able（原广告已结束）",
+          "url": "https://www.able.co.jp/detail/Detail.do?bk=000000763191677001",
+          "observedAt": "2026-12-02T20:04:37+09:00"
         },
         {
           "label": "SUUMO · Housecom（12月下旬旧广告，现不可访问）",
@@ -265,7 +271,7 @@
           "observedAt": "2026-11-25T09:00:17+09:00"
         }
       ],
-      "sourceUrl": "https://www.able.co.jp/detail/Detail.do?bk=000000763191677001"
+      "sourceUrl": "https://suumo.jp/chintai/jnc_000110841831/?bc=100534739900"
     },
     {
       "id": "N001",
