@@ -752,11 +752,12 @@
       "bedrooms": 4,
       "moveIn": "广告预计2026年12月上旬，实际竣工及入住日待核",
       "lease": "普通借家 · 2年",
-      "parking": "1台免费，广告称可停2台，第2台条件待核",
+      "parking": "停车说法不一致：Able写无，另两份广告写免费或含租金，待核",
       "summary": "28万日元，100.4平方米。小野原西3丁目20-8的两层独栋，按门牌登记坐标到OIS骑车约2分钟。",
       "statusNote": "已核公开门牌、通学和照片。实际竣工、交付及空室待确认。",
       "attention": [
         "广告建月为2026年11月。Able入住栏仍写建设中、预计12月上旬，另两份广告列12月；实际竣工、入住日和空室待核。",
+        "Able停车栏写无；同一Able店的SUUMO和Housecom写免费或含租金。车位有无、台数及费用待核。",
         "现刊户型为4LDK，旧广告把约3.8帖的小房列为储物间，具体用途待核。",
         "不同中介的费用分开列出，签约前可对照各自明细。"
       ],
@@ -771,7 +772,7 @@
         },
         {
           "label": "停车",
-          "value": "1台免费，第2台条件待核"
+          "value": "Able写无；同店SUUMO写免费，Housecom写含租金；待核"
         },
         {
           "label": "押金 / 礼金",
@@ -779,7 +780,7 @@
         },
         {
           "label": "中介费",
-          "value": "广告列15.4万日元（含税）"
+          "value": "普通报价待核；旧广告15.4万，现页符合条件回头客25.2万，税费待核"
         },
         {
           "label": "其他费用（Able）",
@@ -802,9 +803,9 @@
         "key_money_yen": 560000,
         "nonrefundable_contract_one_time_yen": null,
         "parking": {
-          "spaces": 1,
-          "fee_yen": 0,
-          "note": "Able概要明确1台免费，广告提到可停2台，第2台的费用和尺寸待核。"
+          "spaces": null,
+          "fee_yen": null,
+          "note": "Able当前广告的停车栏写无；同一Able店在SUUMO写免费，Housecom写包含于租金。车位有无、台数与费用待核。"
         },
         "lease": {
           "type": "ordinary",
@@ -826,9 +827,9 @@
             "amount_yen": 1250
           },
           {
-            "label": "中介费（当前广告55%，含税）",
-            "amount_yen": 154000,
-            "note": "Able11/14明确广告金额；符合资格的重复客户138600为另一有条件优惠，不当普通报价。"
+            "label": "中介费",
+            "amount_yen": null,
+            "note": "Able旧广告11月14日列154000日元；12月3日现页显示符合回头客条件25.2万日元，普通报价及税费待核。"
           }
         ],
         "qualification_status": "verified_match",
@@ -872,9 +873,9 @@
           "observedAt": "2026-12-01T09:04:04+09:00"
         },
         {
-          "label": "SUUMO（旧广告，现不可访问）",
+          "label": "SUUMO · Able千里中央店（停车写免费）",
           "url": "https://suumo.jp/chintai/bc_100527787208/",
-          "observedAt": "2026-11-23T09:25:20+09:00"
+          "observedAt": "2026-12-03T09:04:06+09:00"
         },
         {
           "label": "CHINTAI",
@@ -887,9 +888,9 @@
           "observedAt": "2026-11-23T09:35:11+09:00"
         },
         {
-          "label": "Housecom",
+          "label": "Housecom（停车写含租金）",
           "url": "https://www.housecom.jp/room_5880509/",
-          "observedAt": "2026-11-23T09:31:10+09:00"
+          "observedAt": "2026-12-03T09:04:04+09:00"
         }
       ],
       "publishPending": false,
