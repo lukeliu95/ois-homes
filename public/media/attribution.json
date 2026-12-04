@@ -702,5 +702,77 @@
     "kind": "route",
     "generated": false,
     "sourceSha256": "ee35d0160a86a2a4b919663e6807bb5ab3a686807a3b3b1f5c28d8fa77eaf8bf"
+  },
+  {
+    "file": "/media/N003/20261204-official-01.jpg",
+    "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00001.jpg",
+    "observedAt": "2026-12-04T09:03:37+09:00",
+    "kind": "interior",
+    "generated": false,
+    "sourceSha256": "81b47b1b7a5a04e38220808e4248c15eec362807c4fa25b28f6d0b84dbaa4366"
+  },
+  {
+    "file": "/media/N003/20261204-official-02.jpg",
+    "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00002.jpg",
+    "observedAt": "2026-12-04T09:03:37+09:00",
+    "kind": "interior",
+    "generated": false,
+    "sourceSha256": "78b2c070c7df3013c34545e2f017af2ba16461ada1bec113911ca0e952a9c1e3"
+  },
+  {
+    "file": "/media/N003/20261204-official-03.jpg",
+    "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00003.jpg",
+    "observedAt": "2026-12-04T09:03:37+09:00",
+    "kind": "interior",
+    "generated": false,
+    "sourceSha256": "bdf104c5ef3b12c69505962703f8427acb28ae8dfa995bc3b81f1230a35540d3"
+  },
+  {
+    "file": "/media/N003/20261204-official-04.jpg",
+    "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00004.jpg",
+    "observedAt": "2026-12-04T09:03:37+09:00",
+    "kind": "interior",
+    "generated": false,
+    "sourceSha256": "b8a95630bfa4db076ade99352b60b127fa843710c22918672d84fa20cfbdef88"
+  },
+  {
+    "file": "/media/N003/20261204-official-05.jpg",
+    "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00005.jpg",
+    "observedAt": "2026-12-04T09:03:37+09:00",
+    "kind": "interior",
+    "generated": false,
+    "sourceSha256": "09a4563eac57ffc537638574d6a30d3b42c7a485aaf8dfeedfdeb543af4968dd"
+  },
+  {
+    "file": "/media/N003/20261204-official-06.jpg",
+    "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00006.jpg",
+    "observedAt": "2026-12-04T09:03:37+09:00",
+    "kind": "kitchen",
+    "generated": false,
+    "sourceSha256": "2e0b09e000c127fdaefd06be74dc83901f0078931dda7fc585bb7b3d28987b93"
+  },
+  {
+    "file": "/media/N003/20261204-official-07.jpg",
+    "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00007.jpg",
+    "observedAt": "2026-12-04T09:03:37+09:00",
+    "kind": "washroom",
+    "generated": false,
+    "sourceSha256": "697d87509004f16f6846f6468d81672e610df00113f74e1bb2b578889eec195c"
+  },
+  {
+    "file": "/media/N003/20261204-official-08.jpg",
+    "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00008.jpg",
+    "observedAt": "2026-12-04T09:03:38+09:00",
+    "kind": "bath",
+    "generated": false,
+    "sourceSha256": "75c88c0a1aab8a0be19537c9cf5c4ee0e1006ebbb7de3c5b654e584339d8a1b8"
+  },
+  {
+    "file": "/media/N003/20261204-official-09.jpg",
+    "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00009.jpg",
+    "observedAt": "2026-12-04T09:03:38+09:00",
+    "kind": "toilet",
+    "generated": false,
+    "sourceSha256": "11ce94a4b48f5f226a0654320c4ac2cf8e5f1c440daf0c85ee3db8b6e6bf66f3"
   }
 ]
