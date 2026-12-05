@@ -9,8 +9,9 @@
       "moveIn": "入住时间协商；另一中介标洽谈中，实际状态待核",
       "lease": "普通借家 · 2年",
       "parking": "车位报价有分歧：每月1.5万或0日元，是否必租待核",
-      "summary": "四间卧室，月租18万日元。车位报价和实际招租状态有差异，需再确认。",
+      "summary": "月租18万日元。两份在刊广告对独栋或连排分类有分歧，是否共墙待核。",
       "attention": [
+        "同一房屋的两份在刊广告分别标“一户建”和“テラス・タウンハウス”；是否共墙待核，暂不计入合格独栋。",
         "Able原广告已结束。Housecom和富士SUUMO仍刊登，另一中介网页标洽谈中（11月28日更新）；实际可租状态待核。",
         "Housecom及富士的SUUMO广告写车位每月1.5万，富士官网写0；实际费用和是否必租待核。",
         "到校导航15分钟；按12公里/小时加3分钟缓冲，慢骑情景约23分钟。",
@@ -96,10 +97,12 @@
           "renewal_yen": 90000,
           "broker_note": "Able旧广告曾列99000日元，现行中介费用未核。"
         },
-        "qualification_status": "verified_match",
+        "qualification_status": "pending",
         "listing_status": "advertised",
-        "building_type": "detached_house",
-        "unresolved_type_conflicts": [],
+        "building_type": "unknown",
+        "unresolved_type_conflicts": [
+          "同一外观、同一户型及面积的两份在刊广告类型不同：富士SUUMO写一户建，HomeMate SUUMO写テラス・タウンハウス。是否与邻栋共墙未有决定性证据，独栋条件待核。"
+        ],
         "route": {
           "mode": "bicycling",
           "minutes": 15,
@@ -185,28 +188,34 @@
           "label": "いい部屋（历史广告入口）",
           "url": "https://www.eheya.net/detail/300001823003376000001/",
           "observedAt": "2026-11-25T09:00:17+09:00"
+        },
+        {
+          "label": "SUUMO · HomeMate（标连排／联排，待核）",
+          "url": "https://suumo.jp/chintai/jnc_000110857077/?bc=100535273296",
+          "observedAt": "2026-12-05T09:19:35+09:00"
         }
       ],
-      "publishPending": false
+      "publishPending": true,
+      "statusNote": "当前广告可读；独栋或连排分类有分歧，是否共墙待核。"
     },
     "N003": {
       "name": "箕面3丁目 B栋",
       "neighborhood": "箕面 · 箕面3丁目",
       "layout": "4LDK",
       "bedrooms": 4,
-      "moveIn": "广告标即入住，实际交付日期待核",
+      "moveIn": "官方暂无空室，已撤出当前结果",
       "lease": "2年 · 普通或定期借家待核",
-      "parking": "广告免费，台数待核",
-      "summary": "同一栋B000重新出现在官方招租页面。4LDK，125.5平方米；完整门牌到学校骑车导航15分钟。",
+      "parking": "此前广告称免费，台数待核",
+      "summary": "官方B000链接转至无空室页面，已撤出当前列表；此前21.5万报价、原图与路线保留归档。",
       "attention": [
-        "网页挂牌不等于中介确认空室；官方广告2026年12月3日更新，12月17日有效。",
-        "另有不可退契约金45万日元和押金5万日元；其他费用按下方分别列出。",
-        "A/B栋共用3-6-25门牌，官方广告对应B000；B栋实际入口未现场核查。",
-        "骑车15分钟为2026年11月7日地址点导航，未实骑；按12公里/小时加3分钟缓冲，慢骑情景约23.5分钟。"
+        "2026-12-05官方B000房间链接转至对应000227001862建物页，标“当前无空室”；こだて賃貸同房页面404，另一转载仍显示招租，状态不一致。因此撤出当前结果并保留档案；不推断全市场已租或交易已完成。",
+        "21.5万日元为12月4日最后有效官方报价；押金5万，另有不可退契约金45万。",
+        "A/B栋共用3-6-25门牌，B栋实际入口未现场核查。",
+        "12月4日归档前的地址点导航15分钟，原路线观测于11月7日，未实骑。"
       ],
       "fees": [
         {
-          "label": "月租",
+          "label": "撤出前最后有效月租",
           "value": "21.5万日元"
         },
         {
@@ -285,8 +294,8 @@
           "broker": "当前官方未列中介费；旧at home曾列1.1个月，现报价待核",
           "insurance": "必须，金额未标"
         },
-        "qualification_status": "verified_match",
-        "listing_status": "advertised",
+        "qualification_status": "withdrawn",
+        "listing_status": "withdrawn",
         "building_type": "detached_house",
         "unresolved_type_conflicts": [],
         "route": {

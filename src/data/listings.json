@@ -4,7 +4,7 @@
     "address": "大阪府箕面市小野原西4-4-16",
     "url": "https://sois.kwansei.ac.jp/osaka-international-school/about/contacts-location"
   },
-  "dataAsOf": "2026-12-04T09:02:06+09:00",
+  "dataAsOf": "2026-12-05T09:19:35+09:00",
   "homes": [
     {
       "id": "N002",
@@ -15,8 +15,9 @@
       "moveIn": "入住时间协商；另一中介标洽谈中，实际状态待核",
       "lease": "普通借家 · 2年",
       "parking": "车位报价有分歧：每月1.5万或0日元，是否必租待核",
-      "summary": "四间卧室，月租18万日元。车位报价和实际招租状态有差异，需再确认。",
+      "summary": "月租18万日元。两份在刊广告对独栋或连排分类有分歧，是否共墙待核。",
       "attention": [
+        "同一房屋的两份在刊广告分别标“一户建”和“テラス・タウンハウス”；是否共墙待核，暂不计入合格独栋。",
         "Able原广告已结束。Housecom和富士SUUMO仍刊登，另一中介网页标洽谈中（11月28日更新）；实际可租状态待核。",
         "Housecom及富士的SUUMO广告写车位每月1.5万，富士官网写0；实际费用和是否必租待核。",
         "到校导航15分钟；按12公里/小时加3分钟缓冲，慢骑情景约23分钟。",
@@ -74,9 +75,9 @@
       "managementFeeYen": 0,
       "sizeM2": 105.13,
       "built": "2011-09",
-      "status": "verified",
-      "statusNote": "已核公开广告和地址级通学证据，实际空室仍需中介确认",
-      "checkedAt": "2026-12-02T20:05:32+09:00",
+      "status": "pending",
+      "statusNote": "当前广告可读；独栋或连排分类有分歧，是否共墙待核。",
+      "checkedAt": "2026-12-05T09:17:57+09:00",
       "parkingYen": null,
       "photos": [
         {
@@ -227,8 +228,13 @@
       "sources": [
         {
           "label": "SUUMO",
+          "url": "https://suumo.jp/chintai/jnc_000110857077/?bc=100535273296",
+          "observedAt": "2026-12-05T09:19:35+09:00"
+        },
+        {
+          "label": "SUUMO",
           "url": "https://suumo.jp/chintai/jnc_000110841831/?bc=100534739900",
-          "observedAt": "2026-12-02T20:05:32+09:00"
+          "observedAt": "2026-12-05T09:17:57+09:00"
         },
         {
           "label": "myhome.nifty.com",
@@ -425,290 +431,6 @@
         }
       ],
       "sourceUrl": "https://suumo.jp/chintai/bc_100535092205/"
-    },
-    {
-      "id": "N003",
-      "name": "箕面3丁目 B栋",
-      "neighborhood": "箕面 · 箕面3丁目",
-      "layout": "4LDK",
-      "bedrooms": 4,
-      "moveIn": "广告标即入住，实际交付日期待核",
-      "lease": "2年 · 普通或定期借家待核",
-      "parking": "广告免费，台数待核",
-      "summary": "同一栋B000重新出现在官方招租页面。4LDK，125.5平方米；完整门牌到学校骑车导航15分钟。",
-      "attention": [
-        "网页挂牌不等于中介确认空室；官方广告2026年12月3日更新，12月17日有效。",
-        "另有不可退契约金45万日元和押金5万日元；其他费用按下方分别列出。",
-        "A/B栋共用3-6-25门牌，官方广告对应B000；B栋实际入口未现场核查。",
-        "骑车15分钟为2026年11月7日地址点导航，未实骑；按12公里/小时加3分钟缓冲，慢骑情景约23.5分钟。"
-      ],
-      "fees": [
-        {
-          "label": "月租",
-          "value": "21.5万日元"
-        },
-        {
-          "label": "管理费",
-          "value": "0日元"
-        },
-        {
-          "label": "停车",
-          "value": "免费，台数待核"
-        },
-        {
-          "label": "每月支持服务",
-          "value": "1,320日元"
-        },
-        {
-          "label": "每月保证费",
-          "value": "月租等费用的2%"
-        },
-        {
-          "label": "押金",
-          "value": "5万日元"
-        },
-        {
-          "label": "不可退契约金",
-          "value": "45万日元"
-        },
-        {
-          "label": "初次保证费",
-          "value": "33,000日元"
-        },
-        {
-          "label": "清洁 / 换锁",
-          "value": "150,000 / 16,500日元"
-        },
-        {
-          "label": "中介费",
-          "value": "当前官方未列，待核"
-        },
-        {
-          "label": "保险",
-          "value": "必须，金额待核"
-        },
-        {
-          "label": "续约费",
-          "value": "新月租1个月"
-        }
-      ],
-      "formalName": "箕面市・シャーメゾン井筒実業株式会社邸 B000",
-      "address": "大阪府箕面市箕面3丁目6番25号",
-      "rentYen": 215000,
-      "managementFeeYen": 0,
-      "sizeM2": 125.5,
-      "built": "2009-02",
-      "status": "verified",
-      "statusNote": "已核公开广告和地址级通学证据，实际空室仍需中介确认",
-      "checkedAt": "2026-12-04T09:02:06+09:00",
-      "parkingYen": 0,
-      "photos": [
-        {
-          "src": "/media/N003/02.jpg",
-          "kind": "exterior",
-          "caption": "房屋外观",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/2P8n2JqJrFZOeEV7Pj1qeg==",
-          "width": 375,
-          "height": 500
-        },
-        {
-          "src": "/media/N003/13-official-floorplan.jpg",
-          "kind": "floorplan",
-          "caption": "原始户型图",
-          "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/layout/0/500/m1421040170b000.jpg",
-          "width": 831,
-          "height": 800
-        },
-        {
-          "src": "/media/N003/20261204-official-01.jpg",
-          "kind": "interior",
-          "caption": "官方室内照片 1",
-          "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00001.jpg",
-          "width": 1024,
-          "height": 768
-        },
-        {
-          "src": "/media/N003/20261204-official-02.jpg",
-          "kind": "interior",
-          "caption": "官方室内照片 2",
-          "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00002.jpg",
-          "width": 1024,
-          "height": 768
-        },
-        {
-          "src": "/media/N003/20261204-official-03.jpg",
-          "kind": "interior",
-          "caption": "官方室内照片 3",
-          "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00003.jpg",
-          "width": 1024,
-          "height": 768
-        },
-        {
-          "src": "/media/N003/20261204-official-04.jpg",
-          "kind": "interior",
-          "caption": "官方和室照片",
-          "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00004.jpg",
-          "width": 1024,
-          "height": 768
-        },
-        {
-          "src": "/media/N003/20261204-official-05.jpg",
-          "kind": "interior",
-          "caption": "官方室内照片 5",
-          "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00005.jpg",
-          "width": 768,
-          "height": 1024
-        },
-        {
-          "src": "/media/N003/20261204-official-06.jpg",
-          "kind": "kitchen",
-          "caption": "官方厨房照片",
-          "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00006.jpg",
-          "width": 768,
-          "height": 1024
-        },
-        {
-          "src": "/media/N003/20261204-official-07.jpg",
-          "kind": "washroom",
-          "caption": "官方洗面台照片",
-          "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00007.jpg",
-          "width": 768,
-          "height": 1024
-        },
-        {
-          "src": "/media/N003/20261204-official-08.jpg",
-          "kind": "bath",
-          "caption": "官方浴室照片",
-          "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00008.jpg",
-          "width": 768,
-          "height": 1024
-        },
-        {
-          "src": "/media/N003/20261204-official-09.jpg",
-          "kind": "toilet",
-          "caption": "官方卫生间照片",
-          "sourceUrl": "https://img.shamaison.com/sys/housing_imgs/new142000/other/0/500/n14210401700002b00009.jpg",
-          "width": 768,
-          "height": 1024
-        },
-        {
-          "src": "/media/N003/01.jpg",
-          "kind": "floorplan",
-          "caption": "原始户型图",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/84I7yhORlrZG9T_WUrh02g==",
-          "width": 640,
-          "height": 616
-        },
-        {
-          "src": "/media/N003/03.jpg",
-          "kind": "interior",
-          "caption": "室内实拍",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/pLQzWvXO2BoNAQB9a_b5Zw==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N003/04.jpg",
-          "kind": "interior",
-          "caption": "室内实拍",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/pLQzWvXO2BoNCKTQI0fxzA==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N003/05.jpg",
-          "kind": "interior",
-          "caption": "室内实拍",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/pLQzWvXO2BqKUD6Y3tHdaA==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N003/06.jpg",
-          "kind": "interior",
-          "caption": "室内实拍",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/pLQzWvXO2BpnFiitaszY9Q==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N003/07.jpg",
-          "kind": "interior",
-          "caption": "室内实拍",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/6GZ8ZSoC7vJAe1UGtEI0Vw==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N003/08.jpg",
-          "kind": "interior",
-          "caption": "室内实拍",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/6GZ8ZSoC7vJl_LuUKrYPWw==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N003/09.jpg",
-          "kind": "kitchen",
-          "caption": "厨房",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/6GZ8ZSoC7vIC-m3Z9etFqA==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N003/10.jpg",
-          "kind": "washroom",
-          "caption": "洗面台",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/6GZ8ZSoC7vIJzenWKj7h1Q==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N003/11.jpg",
-          "kind": "bath",
-          "caption": "浴室",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/6GZ8ZSoC7vJ9NgPBGdtWOQ==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N003/12.jpg",
-          "kind": "toilet",
-          "caption": "卫生间",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/6GZ8ZSoC7vJ4E7fKQ3q3Pw==",
-          "width": 640,
-          "height": 480
-        }
-      ],
-      "commute": {
-        "mode": "bicycling",
-        "minutes": 15,
-        "distanceKm": 4.1,
-        "ascentM": 22,
-        "slowMinutes": 23.5,
-        "note": "官方把完整门牌3-6-25绑定到B000；A/B共用门牌地址点，B栋具体入口未实地核。",
-        "url": "https://www.google.com/maps/dir/?api=1&origin=%E7%AE%95%E9%9D%A2%E5%B8%82%E7%AE%95%E9%9D%A23%E4%B8%81%E7%9B%AE6-25&destination=Osaka%20International%20School%20%E7%AE%95%E9%9D%A2%E5%B8%82&travelmode=bicycling",
-        "observedAt": "2026-11-07T12:11:36+09:00",
-        "image": {
-          "src": "/media/N003/route.png",
-          "kind": "route",
-          "caption": "公开门牌到OIS的自行车导航",
-          "sourceUrl": "https://www.google.com/maps/dir/?api=1&origin=%E7%AE%95%E9%9D%A2%E5%B8%82%E7%AE%95%E9%9D%A23%E4%B8%81%E7%9B%AE6-25&destination=Osaka%20International%20School%20%E7%AE%95%E9%9D%A2%E5%B8%82&travelmode=bicycling"
-        }
-      },
-      "sources": [
-        {
-          "label": "at home",
-          "url": "https://www.athome.co.jp/chintai/1141163017/",
-          "observedAt": "2026-11-07"
-        },
-        {
-          "label": "积水住宅官方",
-          "url": "https://www.shamaison.com/osaka/area/27220/000227001862_142000/00000002700186200020001/",
-          "observedAt": "2026-12-04T09:02:06+09:00"
-        }
-      ],
-      "sourceUrl": "https://www.shamaison.com/osaka/area/27220/000227001862_142000/00000002700186200020001/"
     },
     {
       "id": "N004",
@@ -1353,5 +1075,15 @@
       "sourceUrl": "https://www.shamaison.com/osaka/area/27220/000327008032_142000/00000002700803200030001/"
     }
   ],
-  "archive": []
+  "archive": [
+    {
+      "id": "N003",
+      "name": "箕面市・シャーメゾン井筒実業株式会社邸 B000",
+      "source_url": "https://www.shamaison.com/osaka/area/27220/000227001862_142000/00000002700186200020001/",
+      "rent_yen": 215000,
+      "built_year_month": "2009-02",
+      "qualification_status": "withdrawn",
+      "status_note": "2026-12-05官方B000房间链接转至对应000227001862建物页，标“当前无空室”；こだて賃貸同房页面404，另一转载仍显示招租，状态不一致。因此撤出当前结果并保留档案；不推断全市场已租或交易已完成。"
+    }
+  ]
 }

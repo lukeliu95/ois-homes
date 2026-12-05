@@ -506,7 +506,7 @@ function HomeDetail({
           className={`listing-status ${home.status === "pending" ? "pending" : ""}`}
         >
           <Icon name={home.status === "verified" ? "check" : "pin"} size={13} />
-          {home.status === "verified" ? "广告与路线已核" : "门牌和路线待核"}
+          {home.status === "verified" ? "广告与路线已核" : "房源信息待核"}
         </span>
       </div>
       <div className="detail-heading">
@@ -1130,7 +1130,11 @@ export default function App() {
         <div className="results-toolbar" id="results">
           <div>
             <strong aria-live="polite">{results.length}套房源</strong>
-            <span>整栋一户建 · 月租15万～30万</span>
+            <span>
+              {results.some((home) => home.status === "pending")
+                ? "已核独栋及待核线索"
+                : "整栋一户建"} · 月租15万～30万
+            </span>
           </div>
           <label>
             <span className="sr-only">排序方式</span>
@@ -1177,6 +1181,7 @@ export default function App() {
                         <span>
                           {home.layout} · {home.sizeM2}㎡ · 约
                           {Math.floor(ageYears(home.built))}年
+                          {home.status === "pending" ? " · 待核" : ""}
                         </span>
                         <span
                           className={
