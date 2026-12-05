@@ -1235,7 +1235,7 @@ export default function App() {
                 {!filters.includePending && pendingCount > 0 && (
                   <div className="pending-tip">
                     <strong>还有{pendingCount}套待核线索</strong>
-                    <p>有实际广告和图片，尚缺完整门牌或到校路线。</p>
+                    <p>有实际广告和图片，部分房源信息仍待核实。</p>
                     <button
                       className="text-button"
                       onClick={() =>
