@@ -4,7 +4,7 @@
     "address": "大阪府箕面市小野原西4-4-16",
     "url": "https://sois.kwansei.ac.jp/osaka-international-school/about/contacts-location"
   },
-  "dataAsOf": "2026-12-05T09:19:35+09:00",
+  "dataAsOf": "2026-12-06T21:26:04+09:00",
   "homes": [
     {
       "id": "N002",
@@ -77,7 +77,7 @@
       "built": "2011-09",
       "status": "pending",
       "statusNote": "当前广告可读；独栋或连排分类有分歧，是否共墙待核。",
-      "checkedAt": "2026-12-05T09:17:57+09:00",
+      "checkedAt": "2026-12-06T21:24:38+09:00",
       "parkingYen": null,
       "photos": [
         {
@@ -234,7 +234,7 @@
         {
           "label": "SUUMO",
           "url": "https://suumo.jp/chintai/jnc_000110841831/?bc=100534739900",
-          "observedAt": "2026-12-05T09:17:57+09:00"
+          "observedAt": "2026-12-06T21:24:38+09:00"
         },
         {
           "label": "myhome.nifty.com",
@@ -286,14 +286,14 @@
       "layout": "1SLDK",
       "bedrooms": 1,
       "moveIn": "当前广告写入住日协商，交付日待确认",
-      "lease": "普通借家 · 2年",
+      "lease": "旧广告列普通借家2年，当前条款待核",
       "parking": "广告含2台，尺寸与停放方式待核",
       "summary": "2024年建，车库是这套房的重点。只有一间卧室，适合重视停车空间的人取舍。",
       "attention": [
-        "77.83㎡是两层合计：1楼38.09㎡、2楼39.74㎡。户型中1楼主要是车库，不能按77.83㎡纯住宅面积理解。",
-        "SUUMO写木造。HOME’S旧广告列轻钢及即入住，现已结束。实际建筑材料和交付日待确认。",
-        "月租25万日元，较20万目标高5万；当前原站管理费仅写“—”，尚未核得金额。",
-        "普通借家2年已有同经纪当前广告佐证；原户型图640×243，放大不会增加细节。"
+        "77.83㎡是两层合计：1楼38.09㎡、2楼39.74㎡。户型中1楼主要是车库，净住宅面积待核。",
+        "富士箕面店在こだて賃貸的广告仍显示月租25万，原SUUMO链接已失效，富士官网已结束刊登。实际空室和交付日待核。",
+        "当前广告列木造。HOME’S历史参考资料列轻型钢构，实际建材待核。",
+        "两年普通借家来自同店已结束的广告，现行条款待核。户型原图为640×243。"
       ],
       "fees": [
         {
@@ -302,11 +302,11 @@
         },
         {
           "label": "管理费",
-          "value": "当前原站未列金额（—），待确认"
+          "value": "当前广告列无"
         },
         {
           "label": "停车",
-          "value": "广告含2台，实际尺寸待核"
+          "value": "广告列免费并标可停2台或以上，实际车位待核"
         },
         {
           "label": "押金 / 礼金",
@@ -314,18 +314,18 @@
         },
         {
           "label": "其他初期费用",
-          "value": "尚未取得完整报价，不按0计算"
+          "value": "保险、保证及中介费完整报价待核"
         }
       ],
       "formalName": "間谷西ガレージハウス",
       "address": "大阪府箕面市粟生間谷西5丁目13-8",
       "rentYen": 250000,
-      "managementFeeYen": null,
+      "managementFeeYen": 0,
       "sizeM2": 77.83,
       "built": "2024-02",
       "status": "verified",
       "statusNote": "已核公开广告和地址级通学证据，实际空室仍需中介确认",
-      "checkedAt": "2026-11-25T08:57:26+09:00",
+      "checkedAt": "2026-12-06T21:26:04+09:00",
       "parkingYen": 0,
       "areaNote": "1间卧室；77.83㎡为两层合计，1楼以车库为主",
       "photos": [
@@ -422,7 +422,12 @@
         {
           "label": "SUUMO",
           "url": "https://suumo.jp/chintai/bc_100535092205/",
-          "observedAt": "2026-11-25T08:57:26+09:00"
+          "observedAt": "2026-11-08T09:01:20.535+09:00"
+        },
+        {
+          "label": "kodate.chintaistyle.jp",
+          "url": "https://kodate.chintaistyle.jp/result/detail_227110546454.html",
+          "observedAt": "2026-12-06T21:26:04+09:00"
         },
         {
           "label": "LIFULL HOME’S",
@@ -430,7 +435,7 @@
           "observedAt": "2026-11-08T08:59:29.383+09:00"
         }
       ],
-      "sourceUrl": "https://suumo.jp/chintai/bc_100535092205/"
+      "sourceUrl": "https://kodate.chintaistyle.jp/result/detail_227110546454.html"
     },
     {
       "id": "N004",
@@ -477,7 +482,7 @@
       "built": "2007-02",
       "status": "verified",
       "statusNote": "已核公开广告和地址级通学证据，实际空室仍需中介确认",
-      "checkedAt": "2026-11-25T08:56:05+09:00",
+      "checkedAt": "2026-12-06T21:24:37+09:00",
       "parkingYen": 0,
       "photos": [
         {
@@ -594,7 +599,7 @@
         {
           "label": "www.minoh-ichiba.jp",
           "url": "https://www.minoh-ichiba.jp/chintai/detail-65ec02af83588c61da811414/",
-          "observedAt": "2026-11-25T08:56:05+09:00"
+          "observedAt": "2026-12-06T21:24:37+09:00"
         },
         {
           "label": "chintai-lab.jp",
@@ -663,7 +668,7 @@
       "built": "2026-11",
       "status": "verified",
       "statusNote": "已核公开广告和地址级通学证据，实际空室仍需中介确认",
-      "checkedAt": "2026-12-03T09:04:03+09:00",
+      "checkedAt": "2026-12-06T21:24:38+09:00",
       "parkingYen": null,
       "photos": [
         {
@@ -812,7 +817,7 @@
         {
           "label": "Able",
           "url": "https://www.able.co.jp/kodate/detail/Detail.do?bk=000000189756760001&prefkey=osaka&w=27220037&cf=0&ct=0&sf=0&st=0&b=06&n=B",
-          "observedAt": "2026-12-03T09:04:03+09:00"
+          "observedAt": "2026-12-06T21:24:38+09:00"
         },
         {
           "label": "LIFULL HOME’S · 江坂店（在刊及完整门牌）",
@@ -912,7 +917,7 @@
       "built": "2022-12",
       "status": "verified",
       "statusNote": "已核公开广告和地址级通学证据，实际空室仍需中介确认",
-      "checkedAt": "2026-11-25T08:56:06+09:00",
+      "checkedAt": "2026-12-06T21:24:38+09:00",
       "parkingYen": 0,
       "photos": [
         {
@@ -1069,7 +1074,7 @@
         {
           "label": "积水住宅官方",
           "url": "https://www.shamaison.com/osaka/area/27220/000327008032_142000/00000002700803200030001/",
-          "observedAt": "2026-11-25T08:56:06+09:00"
+          "observedAt": "2026-12-06T21:24:38+09:00"
         }
       ],
       "sourceUrl": "https://www.shamaison.com/osaka/area/27220/000327008032_142000/00000002700803200030001/"
