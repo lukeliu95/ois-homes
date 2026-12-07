@@ -4,7 +4,7 @@
     "address": "大阪府箕面市小野原西4-4-16",
     "url": "https://sois.kwansei.ac.jp/osaka-international-school/about/contacts-location"
   },
-  "dataAsOf": "2026-12-06T21:26:04+09:00",
+  "dataAsOf": "2026-12-07T08:59:00+09:00",
   "homes": [
     {
       "id": "N002",
@@ -12,14 +12,14 @@
       "neighborhood": "箕面 · 箕面3丁目",
       "layout": "4LDK",
       "bedrooms": 4,
-      "moveIn": "入住时间协商；另一中介标洽谈中，实际状态待核",
+      "moveIn": "Housecom列入住协商，另一中介预计12月中旬，实际交付待核",
       "lease": "普通借家 · 2年",
       "parking": "车位报价有分歧：每月1.5万或0日元，是否必租待核",
       "summary": "月租18万日元。两份在刊广告对独栋或连排分类有分歧，是否共墙待核。",
       "attention": [
         "同一房屋的两份在刊广告分别标“一户建”和“テラス・タウンハウス”；是否共墙待核，暂不计入合格独栋。",
-        "Able原广告已结束。Housecom和富士SUUMO仍刊登，另一中介网页标洽谈中（11月28日更新）；实际可租状态待核。",
-        "Housecom及富士的SUUMO广告写车位每月1.5万，富士官网写0；实际费用和是否必租待核。",
+        "原Able及富士广告已结束。Housecom、メイプル及其他在刊来源仍报价18万日元，实际空室待核。",
+        "当前Housecom、メイプル及两份SUUMO均列车位每月1.5万，メイプル还列随租约一并签约。",
         "到校导航15分钟；按12公里/小时加3分钟缓冲，慢骑情景约23分钟。",
         "先展示原 at home 户型。Able 版房间分配和面积有差异，待核。HOME’S 历史参考写4SLDK。"
       ],
@@ -34,7 +34,7 @@
         },
         {
           "label": "停车",
-          "value": "Housecom及富士SUUMO列每月1.5万，富士官网列0；待核"
+          "value": "每月1.5万日元。メイプル列随租约一并签约"
         },
         {
           "label": "每月支持服务",
@@ -62,7 +62,7 @@
         },
         {
           "label": "中介费",
-          "value": "现行报价待核；Able旧广告曾列99,000日元"
+          "value": "メイプル广告列50%，含税口径及其他中介报价待核"
         },
         {
           "label": "续约费",
@@ -77,8 +77,8 @@
       "built": "2011-09",
       "status": "pending",
       "statusNote": "当前广告可读；独栋或连排分类有分歧，是否共墙待核。",
-      "checkedAt": "2026-12-06T21:24:38+09:00",
-      "parkingYen": null,
+      "checkedAt": "2026-12-07T08:59:00+09:00",
+      "parkingYen": 15000,
       "photos": [
         {
           "src": "/media/N002/02.jpg",
@@ -234,7 +234,12 @@
         {
           "label": "SUUMO",
           "url": "https://suumo.jp/chintai/jnc_000110841831/?bc=100534739900",
-          "observedAt": "2026-12-06T21:24:38+09:00"
+          "observedAt": "2026-12-02T20:05:32+09:00"
+        },
+        {
+          "label": "www.housecom.jp",
+          "url": "https://www.housecom.jp/room_5694156/",
+          "observedAt": "2026-12-07T08:59:00+09:00"
         },
         {
           "label": "myhome.nifty.com",
@@ -242,19 +247,19 @@
           "observedAt": "2026-12-02T20:05:27+09:00"
         },
         {
-          "label": "Housecom A号室（入住协商）",
-          "url": "https://www.housecom.jp/room_5694156/",
-          "observedAt": "2026-12-02T20:05:33+09:00"
-        },
-        {
-          "label": "富士官网（车位报价0，待核）",
-          "url": "https://www.iiheya.jp/chintai/B404506587/fuji-hs-minoh-611703/",
-          "observedAt": "2026-12-02T20:05:26+09:00"
-        },
-        {
-          "label": "另一中介（标洽谈中，11月28日更新）",
+          "label": "メイプル A栋（预计12月中旬）",
           "url": "https://www.mapleminoh.co.jp/rent/detail/2191",
-          "observedAt": "2026-12-02T20:05:26+09:00"
+          "observedAt": "2026-12-07T08:59:00+09:00"
+        },
+        {
+          "label": "SUUMO（标独栋，类型待核）",
+          "url": "https://suumo.jp/chintai/jnc_000110857076/?bc=100536965855",
+          "observedAt": "2026-12-07T09:00:10+09:00"
+        },
+        {
+          "label": "富士官网（旧广告已结束）",
+          "url": "https://www.iiheya.jp/chintai/B404506587/fuji-hs-minoh-611703/",
+          "observedAt": "2026-12-07T08:59:01+09:00"
         },
         {
           "label": "Able（原广告已结束）",
@@ -277,165 +282,7 @@
           "observedAt": "2026-11-25T09:00:17+09:00"
         }
       ],
-      "sourceUrl": "https://suumo.jp/chintai/jnc_000110841831/?bc=100534739900"
-    },
-    {
-      "id": "N001",
-      "name": "粟生间谷西 · 车库住宅",
-      "neighborhood": "箕面 · 粟生间谷西5丁目",
-      "layout": "1SLDK",
-      "bedrooms": 1,
-      "moveIn": "当前广告写入住日协商，交付日待确认",
-      "lease": "旧广告列普通借家2年，当前条款待核",
-      "parking": "广告含2台，尺寸与停放方式待核",
-      "summary": "2024年建，车库是这套房的重点。只有一间卧室，适合重视停车空间的人取舍。",
-      "attention": [
-        "77.83㎡是两层合计：1楼38.09㎡、2楼39.74㎡。户型中1楼主要是车库，净住宅面积待核。",
-        "富士箕面店在こだて賃貸的广告仍显示月租25万，原SUUMO链接已失效，富士官网已结束刊登。实际空室和交付日待核。",
-        "当前广告列木造。HOME’S历史参考资料列轻型钢构，实际建材待核。",
-        "两年普通借家来自同店已结束的广告，现行条款待核。户型原图为640×243。"
-      ],
-      "fees": [
-        {
-          "label": "月租",
-          "value": "25万日元"
-        },
-        {
-          "label": "管理费",
-          "value": "当前广告列无"
-        },
-        {
-          "label": "停车",
-          "value": "广告列免费并标可停2台或以上，实际车位待核"
-        },
-        {
-          "label": "押金 / 礼金",
-          "value": "无 / 50万日元"
-        },
-        {
-          "label": "其他初期费用",
-          "value": "保险、保证及中介费完整报价待核"
-        }
-      ],
-      "formalName": "間谷西ガレージハウス",
-      "address": "大阪府箕面市粟生間谷西5丁目13-8",
-      "rentYen": 250000,
-      "managementFeeYen": 0,
-      "sizeM2": 77.83,
-      "built": "2024-02",
-      "status": "verified",
-      "statusNote": "已核公开广告和地址级通学证据，实际空室仍需中介确认",
-      "checkedAt": "2026-12-06T21:26:04+09:00",
-      "parkingYen": 0,
-      "areaNote": "1间卧室；77.83㎡为两层合计，1楼以车库为主",
-      "photos": [
-        {
-          "src": "/media/N001/01.jpg",
-          "kind": "floorplan",
-          "caption": "原始户型图",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/otRZMRofdz9Cr9LCPGl1EQ==",
-          "width": 640,
-          "height": 243
-        },
-        {
-          "src": "/media/N001/02.jpg",
-          "kind": "exterior",
-          "caption": "房屋外观",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/otRZMRofdz_SAqvrJziy6g==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N001/03.jpg",
-          "kind": "interior",
-          "caption": "室内实拍",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/otRZMRofdz-mDbZk0oP3RQ==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N001/04.jpg",
-          "kind": "interior",
-          "caption": "室内实拍",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/sihIp6PU001FtTVgOY4QdA==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N001/05.jpg",
-          "kind": "kitchen",
-          "caption": "厨房",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/sihIp6PU002IQSS2aH_nnw==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N001/07.jpg",
-          "kind": "interior",
-          "caption": "室内实拍",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/E28sRCxG1GhH-8PwSq08nw==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N001/11.jpg",
-          "kind": "toilet",
-          "caption": "卫生间",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/E28sRCxG1GghlTNumiGpXw==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N001/18.jpg",
-          "kind": "washroom",
-          "caption": "洗面台",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/a9oLFxup-m9_TS85LrJKIQ==",
-          "width": 640,
-          "height": 480
-        },
-        {
-          "src": "/media/N001/20.jpg",
-          "kind": "bath",
-          "caption": "浴室",
-          "sourceUrl": "https://www.athome.co.jp/image_files/path/a9oLFxup-m-7-kMlg1CB8g==",
-          "width": 640,
-          "height": 480
-        }
-      ],
-      "commute": {
-        "mode": "bicycling",
-        "minutes": 13,
-        "distanceKm": 3.1,
-        "ascentM": 19,
-        "slowMinutes": 18.5,
-        "note": "公开完整门牌地址点，具体玄关和自行车出口未实地核。",
-        "url": "https://www.google.com/maps/dir/?api=1&origin=%E7%AE%95%E9%9D%A2%E5%B8%82%E7%B2%9F%E7%94%9F%E9%96%93%E8%B0%B7%E8%A5%BF5%E4%B8%81%E7%9B%AE13-8&destination=Osaka%20International%20School%20%E7%AE%95%E9%9D%A2%E5%B8%82&travelmode=bicycling",
-        "observedAt": "2026-11-07T12:04:59+09:00",
-        "image": {
-          "src": "/media/N001/route.png",
-          "kind": "route",
-          "caption": "公开门牌到OIS的自行车导航",
-          "sourceUrl": "https://www.google.com/maps/dir/?api=1&origin=%E7%AE%95%E9%9D%A2%E5%B8%82%E7%B2%9F%E7%94%9F%E9%96%93%E8%B0%B7%E8%A5%BF5%E4%B8%81%E7%9B%AE13-8&destination=Osaka%20International%20School%20%E7%AE%95%E9%9D%A2%E5%B8%82&travelmode=bicycling"
-        }
-      },
-      "sources": [
-        {
-          "label": "SUUMO",
-          "url": "https://suumo.jp/chintai/bc_100535092205/",
-          "observedAt": "2026-11-08T09:01:20.535+09:00"
-        },
-        {
-          "label": "kodate.chintaistyle.jp",
-          "url": "https://kodate.chintaistyle.jp/result/detail_227110546454.html",
-          "observedAt": "2026-12-06T21:26:04+09:00"
-        },
-        {
-          "label": "LIFULL HOME’S",
-          "url": "https://www.homes.co.jp/chintai/b-1578820003461/",
-          "observedAt": "2026-11-08T08:59:29.383+09:00"
-        }
-      ],
-      "sourceUrl": "https://kodate.chintaistyle.jp/result/detail_227110546454.html"
+      "sourceUrl": "https://www.housecom.jp/room_5694156/"
     },
     {
       "id": "N004",
@@ -1081,6 +928,15 @@
     }
   ],
   "archive": [
+    {
+      "id": "N001",
+      "name": "間谷西ガレージハウス",
+      "source_url": "https://kodate.chintaistyle.jp/result/detail_227110546454.html",
+      "rent_yen": 250000,
+      "built_year_month": "2024-02",
+      "qualification_status": "ended",
+      "status_note": "12月7日こだて賃貸明确显示招租结束，富士官网同屋广告也已结束；复核未找到其他有效招租详情。保留原照片、户型和路线供查阅。"
+    },
     {
       "id": "N003",
       "name": "箕面市・シャーメゾン井筒実業株式会社邸 B000",

@@ -6,14 +6,14 @@
       "neighborhood": "箕面 · 箕面3丁目",
       "layout": "4LDK",
       "bedrooms": 4,
-      "moveIn": "入住时间协商；另一中介标洽谈中，实际状态待核",
+      "moveIn": "Housecom列入住协商，另一中介预计12月中旬，实际交付待核",
       "lease": "普通借家 · 2年",
       "parking": "车位报价有分歧：每月1.5万或0日元，是否必租待核",
       "summary": "月租18万日元。两份在刊广告对独栋或连排分类有分歧，是否共墙待核。",
       "attention": [
         "同一房屋的两份在刊广告分别标“一户建”和“テラス・タウンハウス”；是否共墙待核，暂不计入合格独栋。",
-        "Able原广告已结束。Housecom和富士SUUMO仍刊登，另一中介网页标洽谈中（11月28日更新）；实际可租状态待核。",
-        "Housecom及富士的SUUMO广告写车位每月1.5万，富士官网写0；实际费用和是否必租待核。",
+        "原Able及富士广告已结束。Housecom、メイプル及其他在刊来源仍报价18万日元，实际空室待核。",
+        "当前Housecom、メイプル及两份SUUMO均列车位每月1.5万，メイプル还列随租约一并签约。",
         "到校导航15分钟；按12公里/小时加3分钟缓冲，慢骑情景约23分钟。",
         "先展示原 at home 户型。Able 版房间分配和面积有差异，待核。HOME’S 历史参考写4SLDK。"
       ],
@@ -28,7 +28,7 @@
         },
         {
           "label": "停车",
-          "value": "Housecom及富士SUUMO列每月1.5万，富士官网列0；待核"
+          "value": "每月1.5万日元。メイプル列随租约一并签约"
         },
         {
           "label": "每月支持服务",
@@ -56,7 +56,7 @@
         },
         {
           "label": "中介费",
-          "value": "现行报价待核；Able旧广告曾列99,000日元"
+          "value": "メイプル广告列50%，含税口径及其他中介报价待核"
         },
         {
           "label": "续约费",
@@ -76,15 +76,15 @@
         "nonrefundable_contract_one_time_yen": null,
         "parking": {
           "spaces": 1,
-          "fee_yen": null,
-          "note": "Housecom与同一富士箕面支店的SUUMO广告各列每月1.5万；富士官网列0，价格及是否必租待核。"
+          "fee_yen": 15000,
+          "note": "现行Housecom及两份SUUMO均列每月1.5万，メイプル列随租约一并签约。"
         },
         "lease": {
           "type": "ordinary",
           "term_months": 24,
-          "note": "现行SUUMO富士箕面支店广告写普通借家2年。"
+          "note": "现行SUUMO两份广告均列普通借家2年。"
         },
-        "move_in": "Housecom和富士SUUMO广告写入住协商；另有中介网页标洽谈中，实际可租状态待核",
+        "move_in": "Housecom列入住协商，メイプル及HomeMate预计12月中旬，实际交付日待核",
         "extra_costs": {
           "cleaning_yen": 94100,
           "key_exchange_yen": 33000,
@@ -93,15 +93,15 @@
           "guarantee_initial": "月总付额50%",
           "guarantee_monthly": "月总付额2%",
           "broker_able_yen": null,
-          "insurance": "现行SUUMO转载列2年17,900日元，Housecom现页只写须投保。以合同为准。",
+          "insurance": "HomeMate SUUMO列2年17,900日元，其他中介实际保险报价待核。",
           "renewal_yen": 90000,
-          "broker_note": "Able旧广告曾列99000日元，现行中介费用未核。"
+          "broker_note": "メイプル广告列50%，含税口径及其他中介报价待核。"
         },
         "qualification_status": "pending",
         "listing_status": "advertised",
         "building_type": "unknown",
         "unresolved_type_conflicts": [
-          "同一外观、同一户型及面积的两份在刊广告类型不同：富士SUUMO写一户建，HomeMate SUUMO写テラス・タウンハウス。是否与邻栋共墙未有决定性证据，独栋条件待核。"
+          "同一A栋的在刊广告分别列独栋和连排／联排；是否共墙仍待核。"
         ],
         "route": {
           "mode": "bicycling",
@@ -155,19 +155,29 @@
       "addressSourceObservedAt": "2026-11-07",
       "extraSources": [
         {
-          "label": "Housecom A号室（入住协商）",
-          "url": "https://www.housecom.jp/room_5694156/",
-          "observedAt": "2026-12-02T20:05:33+09:00"
-        },
-        {
-          "label": "富士官网（车位报价0，待核）",
-          "url": "https://www.iiheya.jp/chintai/B404506587/fuji-hs-minoh-611703/",
-          "observedAt": "2026-12-02T20:05:26+09:00"
-        },
-        {
-          "label": "另一中介（标洽谈中，11月28日更新）",
+          "label": "メイプル A栋（预计12月中旬）",
           "url": "https://www.mapleminoh.co.jp/rent/detail/2191",
-          "observedAt": "2026-12-02T20:05:26+09:00"
+          "observedAt": "2026-12-07T08:59:00+09:00"
+        },
+        {
+          "label": "SUUMO（标独栋，类型待核）",
+          "url": "https://suumo.jp/chintai/jnc_000110857076/?bc=100536965855",
+          "observedAt": "2026-12-07T09:00:10+09:00"
+        },
+        {
+          "label": "SUUMO · HomeMate（标连排／联排，待核）",
+          "url": "https://suumo.jp/chintai/jnc_000110857077/?bc=100535273296",
+          "observedAt": "2026-12-07T08:59:35+09:00"
+        },
+        {
+          "label": "富士官网（旧广告已结束）",
+          "url": "https://www.iiheya.jp/chintai/B404506587/fuji-hs-minoh-611703/",
+          "observedAt": "2026-12-07T08:59:01+09:00"
+        },
+        {
+          "label": "富士SUUMO（旧广告链接已失效）",
+          "url": "https://suumo.jp/chintai/jnc_000110841831/?bc=100534739900",
+          "observedAt": "2026-12-07T08:59:00+09:00"
         },
         {
           "label": "Able（原广告已结束）",
@@ -188,11 +198,6 @@
           "label": "いい部屋（历史广告入口）",
           "url": "https://www.eheya.net/detail/300001823003376000001/",
           "observedAt": "2026-11-25T09:00:17+09:00"
-        },
-        {
-          "label": "SUUMO · HomeMate（标连排／联排，待核）",
-          "url": "https://suumo.jp/chintai/jnc_000110857077/?bc=100535273296",
-          "observedAt": "2026-12-05T09:19:35+09:00"
         }
       ],
       "publishPending": true,
@@ -423,8 +428,8 @@
         },
         "move_in": "こだて賃貸当前广告写入住日协商，实际交付日待确认",
         "extra_costs": null,
-        "qualification_status": "verified_match",
-        "listing_status": "advertised",
+        "qualification_status": "ended",
+        "listing_status": "ended",
         "building_type": "detached_house",
         "unresolved_type_conflicts": [],
         "route": {
