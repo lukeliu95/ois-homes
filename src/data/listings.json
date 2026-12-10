@@ -4,7 +4,7 @@
     "address": "大阪府箕面市小野原西4-4-16",
     "url": "https://sois.kwansei.ac.jp/osaka-international-school/about/contacts-location"
   },
-  "dataAsOf": "2026-12-09T08:57:12+09:00",
+  "dataAsOf": "2026-12-10T09:05:32+09:00",
   "homes": [
     {
       "id": "N002",
@@ -467,12 +467,12 @@
       "neighborhood": "箕面 · 小野原西3丁目",
       "layout": "4LDK（旧广告将小房列为储物间）",
       "bedrooms": 4,
-      "moveIn": "一份广告列可立即入住，Able仍列建设中，交付日待核",
+      "moveIn": "Able现行广告列可立即入住，实际交付及空室待确认",
       "lease": "普通借家 · 2年",
       "parking": "Able列免费1台，第2台的费用和实际可停尺寸待核",
       "summary": "28万日元，100.4平方米。小野原西3丁目20-8的两层独栋，按门牌登记坐标到OIS骑车约2分钟。",
       "attention": [
-        "賃貸EX的Housecom绿地公园店广告列可立即入住。Able仍列建设中、预计12月上旬，Housecom另一店列12月。实际竣工、交付日和空室待核。",
+        "Able于12月9日将入住栏改为可立即入住，同店的SUUMO和CHINTAI也列即入。Housecom另一店仅列12月。实际交付日期和空室待确认。",
         "Able停车栏列免费1台，同页介绍提及可停2台。第2台的费用和实际可停尺寸待核。",
         "现刊户型为4LDK，旧广告把约3.8帖的小房列为储物间，具体用途待核。",
         "不同中介的费用分开列出，签约前可对照各自明细。"
@@ -515,7 +515,7 @@
       "built": "2026-11",
       "status": "verified",
       "statusNote": "已核公开广告和地址级通学证据，实际空室仍需中介确认",
-      "checkedAt": "2026-12-09T08:57:12+09:00",
+      "checkedAt": "2026-12-10T09:05:32+09:00",
       "parkingYen": 0,
       "photos": [
         {
@@ -664,12 +664,12 @@
         {
           "label": "Able",
           "url": "https://www.able.co.jp/kodate/detail/Detail.do?bk=000000189756760001&prefkey=osaka&w=27220037&cf=0&ct=0&sf=0&st=0&b=06&n=B",
-          "observedAt": "2026-12-09T08:57:12+09:00"
+          "observedAt": "2026-12-10T09:05:32+09:00"
         },
         {
           "label": "賃貸EX · Housecom绿地公园店（列可立即入住）",
           "url": "https://chintai-ex.jp/dwelling/show/z_2_b9ac6b5f4701416d7840bf5fedbee2c9",
-          "observedAt": "2026-12-09T08:58:30+09:00"
+          "observedAt": "2026-12-10T09:05:33+09:00"
         },
         {
           "label": "LIFULL HOME’S · 江坂店（在刊及完整门牌）",
@@ -679,12 +679,12 @@
         {
           "label": "SUUMO · Able千里中央店（停车写免费）",
           "url": "https://suumo.jp/chintai/bc_100527787208/",
-          "observedAt": "2026-12-09T08:57:12+09:00"
+          "observedAt": "2026-12-10T09:05:32+09:00"
         },
         {
           "label": "CHINTAI",
           "url": "https://www.chintai.net/detail/bk/0000001890000000007567600001/",
-          "observedAt": "2026-11-23T09:25:21+09:00"
+          "observedAt": "2026-12-10T09:05:35+09:00"
         },
         {
           "label": "LIFULL HOME’S · 绿地公园店",
@@ -694,7 +694,7 @@
         {
           "label": "Housecom（停车写含租金）",
           "url": "https://www.housecom.jp/room_5880509/",
-          "observedAt": "2026-12-09T08:57:13+09:00"
+          "observedAt": "2026-12-10T09:05:32+09:00"
         }
       ],
       "sourceUrl": "https://www.able.co.jp/kodate/detail/Detail.do?bk=000000189756760001&prefkey=osaka&w=27220037&cf=0&ct=0&sf=0&st=0&b=06&n=B"
