@@ -810,7 +810,7 @@
       "summary": "28万日元，100.4平方米。小野原西3丁目20-8的两层独栋，按门牌登记坐标到OIS骑车约2分钟。",
       "statusNote": "已核公开门牌、通学和照片。实际竣工、交付及空室待确认。",
       "attention": [
-        "Able及同店的SUUMO、CHINTAI仍列可立即入住。Housecom建物页显示空室0件，江坂店原广告已隐藏房号和租金。实际空室及交付日期待确认。",
+        "Able及同店的SUUMO、CHINTAI仍列可立即入住。Housecom楼栋页显示空室0件，江坂和北千里店的原详情均隐藏房号和租金。绿地公园店的旧转载返回404。实际空室和交付日期待确认。",
         "Able停车栏列免费1台，同页介绍提及可停2台。第2台的费用和实际可停尺寸待核。",
         "现刊户型为4LDK，旧广告把约3.8帖的小房列为储物间，具体用途待核。",
         "不同中介的费用分开列出，签约前可对照各自明细。"
@@ -866,7 +866,7 @@
           "term_months": 24,
           "note": "当前Able明确一般契約2年間，不仅凭2年推断。"
         },
-        "move_in": "Able仍列可立即入住，Housecom建物页列空室0件，实际空室和交付日待核。",
+        "move_in": "Able仍列可立即入住，Housecom楼栋页列空室0件，绿地公园店旧转载已打不开。实际空室和交付日待核。",
         "extra_costs": [
           {
             "label": "初期消毒",
@@ -924,32 +924,37 @@
         {
           "label": "Housecom B栋（本站列空室0件）",
           "url": "https://www.housecom.jp/build_5880163/",
-          "observedAt": "2026-12-11T09:01:23+09:00"
+          "observedAt": "2026-12-12T09:02:28+09:00"
         },
         {
           "label": "Housecom江坂店（原报价已隐藏）",
           "url": "https://www.housecom.jp/room_5880509/",
-          "observedAt": "2026-12-11T09:00:20+09:00"
+          "observedAt": "2026-12-12T09:01:33+09:00"
         },
         {
-          "label": "賃貸EX · Housecom绿地公园店（列可立即入住）",
+          "label": "Housecom北千里店（原报价已隐藏）",
+          "url": "https://www.housecom.jp/room_5894462/",
+          "observedAt": "2026-12-12T09:04:22+09:00"
+        },
+        {
+          "label": "賃貸EX · Housecom绿地公园店（原转载返回404）",
           "url": "https://chintai-ex.jp/dwelling/show/z_2_b9ac6b5f4701416d7840bf5fedbee2c9",
-          "observedAt": "2026-12-11T09:01:13+09:00"
+          "observedAt": "2026-12-12T09:02:33+09:00"
+        },
+        {
+          "label": "SUUMO · Able千里中央店（停车写免费）",
+          "url": "https://suumo.jp/chintai/bc_100527787208/",
+          "observedAt": "2026-12-12T09:01:30+09:00"
+        },
+        {
+          "label": "CHINTAI",
+          "url": "https://www.chintai.net/detail/bk/0000001890000000007567600001/",
+          "observedAt": "2026-12-12T09:02:27+09:00"
         },
         {
           "label": "LIFULL HOME’S · 江坂店（历史门牌依据）",
           "url": "https://www.homes.co.jp/chintai/b-1034530349304/",
           "observedAt": "2026-12-01T09:04:04+09:00"
-        },
-        {
-          "label": "SUUMO · Able千里中央店（停车写免费）",
-          "url": "https://suumo.jp/chintai/bc_100527787208/",
-          "observedAt": "2026-12-11T09:00:23+09:00"
-        },
-        {
-          "label": "CHINTAI",
-          "url": "https://www.chintai.net/detail/bk/0000001890000000007567600001/",
-          "observedAt": "2026-12-11T09:01:22+09:00"
         },
         {
           "label": "LIFULL HOME’S · 绿地公园店",
