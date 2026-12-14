@@ -4,7 +4,7 @@
     "address": "大阪府箕面市小野原西4-4-16",
     "url": "https://sois.kwansei.ac.jp/osaka-international-school/about/contacts-location"
   },
-  "dataAsOf": "2026-12-12T09:01:31+09:00",
+  "dataAsOf": "2026-12-14T09:03:58+09:00",
   "homes": [
     {
       "id": "N002",
@@ -318,13 +318,13 @@
       "layout": "3LDK",
       "bedrooms": 3,
       "moveIn": "广告标即入住，实际空室待确认",
-      "lease": "定期借家至2037年3月31日，法人普通借家可商谈",
+      "lease": "定期借家。箕面不动产市场列到2037年3月31日，Able合同栏写27/03/31，实际到期日待确认",
       "parking": "1台免费，第2台另1万日元/月",
       "summary": "月租16万日元的两层独栋。最短骑行导航19分钟、4.9公里，经国道171号。有院子、两处停车空间。",
       "attention": [
         "最短骑行路线经国道171号，另外两条导航路线为24和25分钟。未实骑。",
-        "原中介标定期借家至2037年3月31日，法人签普通租约可商谈。",
-        "经纪费在原中介与SUUMO的显示不同。火灾保险和租赁保证均需加入，金额待核。"
+        "箕面不动产市场和Able简介列2037年3月31日，Able同页合同栏写27/03/31。实际到期日待确认。原中介列法人可商谈普通租约。",
+        "原中介、SUUMO和Able列2007年2月建，メイプル列2007年3月，建月暂按原中介记录。"
       ],
       "fees": [
         {
@@ -344,8 +344,12 @@
           "value": "16万 / 32万日元"
         },
         {
-          "label": "其他费用",
-          "value": "火灾保险和租赁保证另计，金额待核。经纪费报价有差异。"
+          "label": "中介费",
+          "value": "Able列88,000日元（含税）；メイプル列月租50%，税费口径待核。"
+        },
+        {
+          "label": "保险 / 保证费",
+          "value": "火灾保险另计，金额待核。Able列保证费初次为月付总额50%，之后每年更新10,000日元。"
         }
       ],
       "formalName": "箕面市箕面6丁目貸家",
@@ -356,7 +360,7 @@
       "built": "2007-02",
       "status": "verified",
       "statusNote": "已核公开广告和地址级通学证据，实际空室仍需中介确认",
-      "checkedAt": "2026-12-06T21:24:37+09:00",
+      "checkedAt": "2026-12-14T09:03:58+09:00",
       "parkingYen": 0,
       "photos": [
         {
@@ -473,7 +477,7 @@
         {
           "label": "www.minoh-ichiba.jp",
           "url": "https://www.minoh-ichiba.jp/chintai/detail-65ec02af83588c61da811414/",
-          "observedAt": "2026-12-06T21:24:37+09:00"
+          "observedAt": "2026-12-14T09:03:58+09:00"
         },
         {
           "label": "chintai-lab.jp",
@@ -481,9 +485,19 @@
           "observedAt": "2026-11-22T09:00:25+09:00"
         },
         {
-          "label": "SUUMO（现行转载）",
+          "label": "Able 东栋（合同栏与简介日期有差异）",
+          "url": "https://www.able.co.jp/teiki/detail/Detail.do?bk=000000763452691001&cf=0&ct=0&f=202034006&n=B&prefkey=osaka&sf=0&st=0",
+          "observedAt": "2026-12-14T09:05:03+09:00"
+        },
+        {
+          "label": "メイプル 东栋（建月列2007年3月）",
+          "url": "https://www.mapleminoh.co.jp/rent/detail/8102",
+          "observedAt": "2026-12-14T09:03:56+09:00"
+        },
+        {
+          "label": "SUUMO（列定期借家到2037年3月）",
           "url": "https://suumo.jp/chintai/jnc_000089160981/?bc=100539450760",
-          "observedAt": "2026-12-01T09:03:37+09:00"
+          "observedAt": "2026-12-14T09:04:35+09:00"
         }
       ],
       "sourceUrl": "https://www.minoh-ichiba.jp/chintai/detail-65ec02af83588c61da811414/"
