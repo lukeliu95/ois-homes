@@ -6,16 +6,16 @@
       "neighborhood": "箕面 · 箕面3丁目",
       "layout": "4LDK",
       "bedrooms": 4,
-      "moveIn": "SUUMO列入住协商，メイプル标洽谈中，交付日待核",
+      "moveIn": "SUUMO列入住协商，TAKTAS列有人居住，メイプル标洽谈中。交付日待确认。",
       "lease": "普通借家 · 2年",
       "parking": "每月1.5万日元，メイプル列车位随租约一并签约",
-      "summary": "月租18万日元。メイプル标洽谈中，是否与邻栋共墙待核。",
+      "summary": "整栋一户建，月租18万日元，骑车到OIS导航14分钟。メイプル仍列洽谈中，实际空室待确认。",
       "attention": [
-        "SUUMO现行广告标一户建，旧广告曾标连排。是否与邻栋共墙待核，暂不计入合格独栋。",
-        "メイプル标洽谈中、预计12月中旬入住。TAKTAS标有人居住，Housecom原广告已隐藏房号和租金。",
-        "SUUMO、メイプル和TAKTAS均列每月停车费1.5万日元。メイプル要求一并签约。",
-        "到校导航15分钟；按12公里/小时加3分钟缓冲，慢骑情景约23分钟。",
-        "先展示现行SUUMO户型小图。原at home与Able图的房间分配和面积标注有差异，实际尺寸待核。"
+        "广告外观与箕面3丁目7-27街景一致。街景可见与邻栋之间的空隙，航拍可辨独立屋顶。",
+        "SUUMO仍挂牌，TAKTAS列有人居住，メイプル标洽谈中，Housecom楼栋页列空室0件。",
+        "SUUMO、メイプル和TAKTAS均列每月停车费1.5万日元。メイプル要求车位一并签约。",
+        "地图骑车14分钟、3.9公里。按12公里/小时加3分钟，慢骑约23分钟。",
+        "首图为SUUMO在刊户型原图。at home与Able旧版本有房间分配和面积标注差异，实际尺寸待核。"
       ],
       "fees": [
         {
@@ -88,7 +88,7 @@
           "term_months": 24,
           "note": "现行SUUMO明确普通借家2年。"
         },
-        "move_in": "SUUMO列入住协商，メイプル标洽谈中、预计12月中旬，TAKTAS标有人居住，实际交付待核。",
+        "move_in": "SUUMO列入住协商，TAKTAS列有人居住、入住协商，メイプル列洽谈中。实际空室和交付日待确认。",
         "extra_costs": {
           "cleaning_yen": null,
           "key_exchange_yen": 33000,
@@ -102,16 +102,14 @@
           "broker_note": "メイプル广告列50%，含税口径及其他中介报价待核。",
           "cleaning_note": "SUUMO列1,210日元，メイプル列94,100日元，实际金额待核。"
         },
-        "qualification_status": "pending",
+        "qualification_status": "verified_match",
         "listing_status": "advertised",
-        "building_type": "unknown",
-        "unresolved_type_conflicts": [
-          "现行SUUMO列一户建，历史广告曾标连排，是否与邻栋共墙待核。"
-        ],
+        "building_type": "detached_house",
+        "unresolved_type_conflicts": [],
         "route": {
           "mode": "bicycling",
-          "minutes": 15,
-          "distance_km": 4,
+          "minutes": 14,
+          "distance_km": 3.9,
           "elevation_up_m": 22,
           "slow_scenario_minutes": 23,
           "address_match_verified": true,
@@ -157,19 +155,25 @@
         "12.jpg": "洗面台",
         "13.jpg": "卫生间",
         "14.jpg": "卫生间",
-        "N002-20261211-floorplan.jpg": "现行SUUMO户型图（原图149×213像素）"
+        "N002-20261211-floorplan.jpg": "现行SUUMO户型图（原图149×213像素）",
+        "route-20261218.png": "箕面3丁目7-27到OIS｜Google 地图骑车14分钟"
       },
-      "addressSourceObservedAt": "2026-11-07",
+      "addressSourceObservedAt": "2026-12-18T10:11:37+09:00",
       "extraSources": [
+        {
+          "label": "Google 街景（A栋与邻栋间隙）",
+          "url": "https://www.google.com/maps/@34.8351377,135.4771109,3a,75y,2.58h,116.84t/data=!3m5!1e1!3m3!1sjBJO-2QZmrfr5olukVGTEw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-26.840395119316%26panoid%3DjBJO-2QZmrfr5olukVGTEw%26yaw%3D2.5831147770823417",
+          "observedAt": "2026-12-18T10:09:21+09:00"
+        },
         {
           "label": "メイプル A栋（洽谈中）",
           "url": "https://www.mapleminoh.co.jp/rent/detail/2191",
-          "observedAt": "2026-12-11T09:00:17+09:00"
+          "observedAt": "2026-12-18T10:01:45+09:00"
         },
         {
           "label": "TAKTAS A栋（有人居住，入住协商）",
           "url": "https://www.hatomarksite-zentaku.com/taktas/chintai_line/eki336/ekikensaku336020/%E7%AE%95%E9%9D%A2%E3%82%BF%E3%82%A6%E3%83%B3%E3%83%8F%E3%82%A6%E3%82%B9%E3%80%80A/taktasbkn6052032.html",
-          "observedAt": "2026-12-11T09:04:00+09:00"
+          "observedAt": "2026-12-18T10:03:25+09:00"
         },
         {
           "label": "Housecom（原房号和租金已隐藏）",
@@ -179,7 +183,7 @@
         {
           "label": "Housecom A栋（本站列空室0件）",
           "url": "https://www.housecom.jp/build_5670610/",
-          "observedAt": "2026-12-11T09:02:14+09:00"
+          "observedAt": "2026-12-18T10:01:44+09:00"
         },
         {
           "label": "SUUMO（旧广告已失效）",
@@ -221,9 +225,7 @@
           "url": "https://www.eheya.net/detail/300001823003376000001/",
           "observedAt": "2026-11-25T09:00:17+09:00"
         }
-      ],
-      "publishPending": true,
-      "statusNote": "メイプル标洽谈中，独栋属性及实际空室待核。"
+      ]
     },
     "N003": {
       "name": "箕面3丁目 B栋",

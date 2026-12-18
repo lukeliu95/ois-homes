@@ -4,7 +4,7 @@
     "address": "大阪府箕面市小野原西4-4-16",
     "url": "https://sois.kwansei.ac.jp/osaka-international-school/about/contacts-location"
   },
-  "dataAsOf": "2026-12-14T09:03:58+09:00",
+  "dataAsOf": "2026-12-18T10:10:30+09:00",
   "homes": [
     {
       "id": "N002",
@@ -12,16 +12,16 @@
       "neighborhood": "箕面 · 箕面3丁目",
       "layout": "4LDK",
       "bedrooms": 4,
-      "moveIn": "SUUMO列入住协商，メイプル标洽谈中，交付日待核",
+      "moveIn": "SUUMO列入住协商，TAKTAS列有人居住，メイプル标洽谈中。交付日待确认。",
       "lease": "普通借家 · 2年",
       "parking": "每月1.5万日元，メイプル列车位随租约一并签约",
-      "summary": "月租18万日元。メイプル标洽谈中，是否与邻栋共墙待核。",
+      "summary": "整栋一户建，月租18万日元，骑车到OIS导航14分钟。メイプル仍列洽谈中，实际空室待确认。",
       "attention": [
-        "SUUMO现行广告标一户建，旧广告曾标连排。是否与邻栋共墙待核，暂不计入合格独栋。",
-        "メイプル标洽谈中、预计12月中旬入住。TAKTAS标有人居住，Housecom原广告已隐藏房号和租金。",
-        "SUUMO、メイプル和TAKTAS均列每月停车费1.5万日元。メイプル要求一并签约。",
-        "到校导航15分钟；按12公里/小时加3分钟缓冲，慢骑情景约23分钟。",
-        "先展示现行SUUMO户型小图。原at home与Able图的房间分配和面积标注有差异，实际尺寸待核。"
+        "广告外观与箕面3丁目7-27街景一致。街景可见与邻栋之间的空隙，航拍可辨独立屋顶。",
+        "SUUMO仍挂牌，TAKTAS列有人居住，メイプル标洽谈中，Housecom楼栋页列空室0件。",
+        "SUUMO、メイプル和TAKTAS均列每月停车费1.5万日元。メイプル要求车位一并签约。",
+        "地图骑车14分钟、3.9公里。按12公里/小时加3分钟，慢骑约23分钟。",
+        "首图为SUUMO在刊户型原图。at home与Able旧版本有房间分配和面积标注差异，实际尺寸待核。"
       ],
       "fees": [
         {
@@ -79,9 +79,9 @@
       "managementFeeYen": 0,
       "sizeM2": 105.13,
       "built": "2011-09",
-      "status": "pending",
-      "statusNote": "メイプル标洽谈中，独栋属性及实际空室待核。",
-      "checkedAt": "2026-12-11T09:02:13+09:00",
+      "status": "verified",
+      "statusNote": "已核公开广告和地址级通学证据，实际空室仍需中介确认",
+      "checkedAt": "2026-12-18T10:01:45+09:00",
       "parkingYen": 15000,
       "photos": [
         {
@@ -223,45 +223,45 @@
       ],
       "commute": {
         "mode": "bicycling",
-        "minutes": 15,
-        "distanceKm": 4,
+        "minutes": 14,
+        "distanceKm": 3.9,
         "ascentM": 22,
         "slowMinutes": 23,
-        "note": "A栋公开完整门牌至学校地址点；具体玄关和自行车出口未实地核，路线观测时间保持原日。",
-        "url": "https://www.google.com/maps/dir/?api=1&origin=%E7%AE%95%E9%9D%A2%E5%B8%82%E7%AE%95%E9%9D%A23%E4%B8%81%E7%9B%AE7-27&destination=Osaka%20International%20School%20%E7%AE%95%E9%9D%A2%E5%B8%82&travelmode=bicycling",
-        "observedAt": "2026-11-07T12:07:52+09:00",
+        "note": "A栋公开门牌地址点至学校定位。导航估计，未实骑，具体入口及停车后校内步行未核。",
+        "url": "https://www.google.com/maps/dir/3-ch%C5%8Dme-7-27+Minoo,+Minoh,+Osaka+562-0001/Senri+%26+Osaka+International+Schools+of+Kwansei+Gakuin,+4+Chome-4-16+Onoharanishi,+Minoh,+Osaka+562-0032/@34.8352274,135.4722656,14z/data=!3m2!4b1!5s0x6000fb9fd57c8a19:0x56c4a5ded139767!4m14!4m13!1m5!1m1!1s0x6000fa39cb2ba82b:0x7ed28c3d22fe5169!2m2!1d135.4770321!2d34.8352256!1m5!1m1!1s0x6000fb7578eba105:0x67295648223f4dae!2m2!1d135.508668!2d34.8295!3e1",
+        "observedAt": "2026-12-18T10:10:30+09:00",
         "image": {
-          "src": "/media/N002/route.png",
+          "src": "/media/N002/route-20261218.png",
           "kind": "route",
-          "caption": "公开门牌到OIS的自行车导航",
-          "sourceUrl": "https://www.google.com/maps/dir/?api=1&origin=%E7%AE%95%E9%9D%A2%E5%B8%82%E7%AE%95%E9%9D%A23%E4%B8%81%E7%9B%AE7-27&destination=Osaka%20International%20School%20%E7%AE%95%E9%9D%A2%E5%B8%82&travelmode=bicycling"
+          "caption": "箕面3丁目7-27到OIS｜Google 地图骑车14分钟",
+          "sourceUrl": "https://www.google.com/maps/dir/3-ch%C5%8Dme-7-27+Minoo,+Minoh,+Osaka+562-0001/Senri+%26+Osaka+International+Schools+of+Kwansei+Gakuin,+4+Chome-4-16+Onoharanishi,+Minoh,+Osaka+562-0032/@34.8352274,135.4722656,14z/data=!3m2!4b1!5s0x6000fb9fd57c8a19:0x56c4a5ded139767!4m14!4m13!1m5!1m1!1s0x6000fa39cb2ba82b:0x7ed28c3d22fe5169!2m2!1d135.4770321!2d34.8352256!1m5!1m1!1s0x6000fb7578eba105:0x67295648223f4dae!2m2!1d135.508668!2d34.8295!3e1"
         }
       },
       "sources": [
         {
+          "label": "www.hatomarksite-zentaku.com",
+          "url": "https://www.hatomarksite-zentaku.com/taktas/chintai_line/eki336/ekikensaku336020/%E7%AE%95%E9%9D%A2%E3%82%BF%E3%82%A6%E3%83%B3%E3%83%8F%E3%82%A6%E3%82%B9%E3%80%80A/taktasbkn6052032.html",
+          "observedAt": "2026-12-18T10:03:25+09:00"
+        },
+        {
           "label": "SUUMO",
           "url": "https://suumo.jp/chintai/jnc_000110857076/?bc=100537244966",
-          "observedAt": "2026-12-11T09:02:13+09:00"
+          "observedAt": "2026-12-18T10:01:45+09:00"
         },
         {
-          "label": "SUUMO",
-          "url": "https://suumo.jp/chintai/jnc_000110841831/?bc=100534739900",
-          "observedAt": "2026-12-02T20:05:32+09:00"
+          "label": "sumo-t-esaka.com",
+          "url": "https://sumo-t-esaka.com/build-10301521/",
+          "observedAt": "2026-12-18T10:11:37+09:00"
         },
         {
-          "label": "myhome.nifty.com",
-          "url": "https://myhome.nifty.com/rent/osaka/minoshi_ct/detail_1335b1a9bc0d3cdc9412aa3cebc5bb92/",
-          "observedAt": "2026-12-02T20:05:27+09:00"
+          "label": "Google 街景（A栋与邻栋间隙）",
+          "url": "https://www.google.com/maps/@34.8351377,135.4771109,3a,75y,2.58h,116.84t/data=!3m5!1e1!3m3!1sjBJO-2QZmrfr5olukVGTEw!2e0!6shttps:%2F%2Fstreetviewpixels-pa.clients6.google.com%2Fv1%2Fthumbnail%3Fcb_client%3Dmaps_sv.tactile%26w%3D900%26h%3D600%26pitch%3D-26.840395119316%26panoid%3DjBJO-2QZmrfr5olukVGTEw%26yaw%3D2.5831147770823417",
+          "observedAt": "2026-12-18T10:09:21+09:00"
         },
         {
           "label": "メイプル A栋（洽谈中）",
           "url": "https://www.mapleminoh.co.jp/rent/detail/2191",
-          "observedAt": "2026-12-11T09:00:17+09:00"
-        },
-        {
-          "label": "TAKTAS A栋（有人居住，入住协商）",
-          "url": "https://www.hatomarksite-zentaku.com/taktas/chintai_line/eki336/ekikensaku336020/%E7%AE%95%E9%9D%A2%E3%82%BF%E3%82%A6%E3%83%B3%E3%83%8F%E3%82%A6%E3%82%B9%E3%80%80A/taktasbkn6052032.html",
-          "observedAt": "2026-12-11T09:04:00+09:00"
+          "observedAt": "2026-12-18T10:01:45+09:00"
         },
         {
           "label": "Housecom（原房号和租金已隐藏）",
@@ -271,7 +271,7 @@
         {
           "label": "Housecom A栋（本站列空室0件）",
           "url": "https://www.housecom.jp/build_5670610/",
-          "observedAt": "2026-12-11T09:02:14+09:00"
+          "observedAt": "2026-12-18T10:01:44+09:00"
         },
         {
           "label": "SUUMO（旧广告已失效）",
@@ -287,6 +287,11 @@
           "label": "富士官网（旧广告已结束）",
           "url": "https://www.iiheya.jp/chintai/B404506587/fuji-hs-minoh-611703/",
           "observedAt": "2026-12-07T08:59:01+09:00"
+        },
+        {
+          "label": "富士SUUMO（旧广告链接已失效）",
+          "url": "https://suumo.jp/chintai/jnc_000110841831/?bc=100534739900",
+          "observedAt": "2026-12-07T08:59:00+09:00"
         },
         {
           "label": "Able（原广告已结束）",
